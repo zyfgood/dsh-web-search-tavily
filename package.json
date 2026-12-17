@@ -1,6 +1,6 @@
 {
   "name": "@zyfgood/dsh-web-search-tavily",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "DeepSeek Harness 插件：把 web_search 的搜索后端从 DeepSeek 云（每次搜索 = 一次完整模型调用）换成 Tavily API（免费 1000 次/月），支持多 key 轮换",
   "type": "module",
   "main": "lib/index.js",
